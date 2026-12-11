@@ -8,8 +8,13 @@ translation_key: resume-review-before-applying
 permalink: /zh/posts/resume-review-before-applying/
 categories: [learning]
 tags: [career, resume, ai]
+image: /assets/images/posts/resume-review-before-applying/cover.png
+image_alt: "用放大镜检查简历，并将经历卡片与简历中的描述逐项对应。"
 featured: false
 ---
+
+![用放大镜检查简历，并将经历卡片与简历中的描述逐项对应。](/assets/images/posts/resume-review-before-applying/cover.png)
+
 
 投出简历后没有收到回复，很容易让人把问题归结为“经历不够好”。但一次没有回应的投递，无法告诉你究竟发生了什么：岗位可能暂停招聘，申请方向可能不合适，简历也可能没有把相关经历说明白。
 

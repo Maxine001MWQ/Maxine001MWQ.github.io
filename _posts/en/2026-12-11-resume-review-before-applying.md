@@ -8,8 +8,13 @@ translation_key: resume-review-before-applying
 permalink: /en/posts/resume-review-before-applying/
 categories: [learning]
 tags: [career, resume, ai]
+image: /assets/images/posts/resume-review-before-applying/cover.png
+image_alt: "A magnifying glass checks a resume while experience cards connect to its claims."
 featured: false
 ---
+
+![A magnifying glass checks a resume while experience cards connect to its claims.](/assets/images/posts/resume-review-before-applying/cover.png)
+
 
 Silence after an application can feel like a judgment on your experience. Yet an unanswered application does not reveal what happened. Hiring may have paused, the role may be a poor fit, or your resume may leave relevant experience unclear.
 
